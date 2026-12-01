@@ -1784,6 +1784,50 @@ export const initialProducts: Product[] = [
     stylingNote:
       "Layer over a tee with straight-leg jeans and sneakers for a relaxed weekend look, or pair with joggers for travel.",
   },
+  {
+    id: "top-043",
+    slug: "white-rib-knit-high-neck-quarter-zip-top",
+    meeshoProductId: "994819395",
+    name: "White Rib-Knit High-Neck Quarter-Zip Top",
+    category: "Tops",
+    subCategory: "Everyday Edit",
+    price: 193,
+    currency: "INR",
+    color: "White",
+    fabric: "Cotton Blend",
+    fit: "Fitted",
+    length: "Regular",
+    neck: "High",
+    pattern: "Solid",
+    patternType: "Solid",
+    sleeve: "Long Sleeves",
+    occasion: "Casual",
+    sizes: ["L"],
+    badge: "NEW",
+    featured: true,
+    trending: true,
+    newArrival: true,
+    rating: 4,
+    ratingCount: 491,
+    meeshoAffiliateUrl:
+      "https://meesho.onelink.me/2yoV?af_dp=supply%3A%2F%2Fopen&af_force_deeplink=true&product_name=product&host_internal=single_product&af_reengagement_window=14d&af_click_lookback=7d&is_retargeting=true&pid=meesho_affiliate_portal&af_web_dp=https%3A%2F%2Fwww.meesho.com%2Fs%2Fp%2Fggafk3&external_product_id=ggafk3&product_id=994819395&utm_source=instagram_autoDM_collection&c=138598695:instagram_autoDM_collection:11114550",
+    images: [
+      "https://images.meesho.com/images/products/994819395/zjy3g.jpg?width=1024",
+      "https://images.meesho.com/images/products/994819395/ognmb.jpg?width=1024",
+      "https://images.meesho.com/images/products/994819395/ryez2.jpg?width=1024",
+    ],
+    description:
+      "A white rib-knit cotton-blend top with a high neck, quarter-zip front and long regular sleeves. Solid finish with a fitted silhouette and regular length - a clean, easy layer for everyday casual wear. Available in size L (bust 40 in, length 19 in).",
+    highlights: [
+      "Rib-knit cotton blend with a clean solid white finish",
+      "High neck with a quarter-zip front",
+      "Long regular sleeves and a fitted silhouette",
+      "Size L (bust 40 in, length 19 in)",
+      "4 stars from 491 Meesho ratings",
+    ],
+    stylingNote:
+      "Pair with high-waisted jeans and trainers for a clean casual look, or layer under a blazer for a smarter everyday outfit.",
+  },
 ];
 
 /* -------------------------------------------------------------------------- */

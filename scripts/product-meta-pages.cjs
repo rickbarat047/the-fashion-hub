@@ -486,6 +486,17 @@ const PRODUCTS = [
     blurb:
       "Brown half-zip fleece sweatshirt at ₹330 - high collar, cuffed sleeves, sizes S, L and XL. Buy direct on Meesho.",
   },
+  {
+    slug: "white-rib-knit-high-neck-quarter-zip-top",
+    name: "White Rib-Knit High-Neck Quarter-Zip Top",
+    price: 193,
+    priceLabel: "₹193",
+    rating: 4,
+    ratingCount: 491,
+    image: "https://images.meesho.com/images/products/994819395/zjy3g.jpg?width=1024",
+    blurb:
+      "White rib-knit cotton-blend top at ₹193 - high neck, quarter-zip front, long sleeves, size L. Buy direct on Meesho.",
+  },
 ];
 
 function esc(s) {
