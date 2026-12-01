@@ -475,6 +475,17 @@ const PRODUCTS = [
     blurb:
       "Black solid Lycra long-sleeve top at ₹195 - round neck, regular fit, sizes S to XL. Buy direct on Meesho.",
   },
+  {
+    slug: "brown-half-zip-fleece-sweatshirt",
+    name: "Brown Half-Zip Fleece Sweatshirt",
+    price: 330,
+    priceLabel: "₹330",
+    rating: 4,
+    ratingCount: 69,
+    image: "https://images.meesho.com/images/products/1090235139/r2zlr.jpg?width=1024",
+    blurb:
+      "Brown half-zip fleece sweatshirt at ₹330 - high collar, cuffed sleeves, sizes S, L and XL. Buy direct on Meesho.",
+  },
 ];
 
 function esc(s) {

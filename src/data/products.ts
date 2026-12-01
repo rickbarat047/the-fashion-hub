@@ -1739,6 +1739,51 @@ export const initialProducts: Product[] = [
     stylingNote:
       "Wear with high-waisted jeans and a leather jacket for an off-duty look, or layer under a blazer for a smarter casual outfit.",
   },
+  {
+    id: "top-042",
+    slug: "brown-half-zip-fleece-sweatshirt",
+    meeshoProductId: "1090235139",
+    name: "Brown Half-Zip Fleece Sweatshirt",
+    category: "Tops",
+    subCategory: "Everyday Edit",
+    price: 330,
+    currency: "INR",
+    color: "Brown",
+    fabric: "Fleece",
+    fit: "Regular",
+    length: "Regular",
+    neck: "Collar",
+    pattern: "Solid",
+    patternType: "Solid",
+    sleeve: "Long Sleeves",
+    occasion: "Casual",
+    sizes: ["S", "L", "XL"],
+    badge: "NEW",
+    featured: true,
+    trending: true,
+    newArrival: true,
+    rating: 4,
+    ratingCount: 69,
+    meeshoAffiliateUrl:
+      "https://meesho.onelink.me/2yoV?af_dp=supply%3A%2F%2Fopen&af_force_deeplink=true&product_name=product&host_internal=single_product&af_reengagement_window=14d&af_click_lookback=7d&is_retargeting=true&pid=meesho_affiliate_portal&af_web_dp=https%3A%2F%2Fwww.meesho.com%2Fs%2Fp%2Fi13itf&external_product_id=i13itf&product_id=1090235139&utm_source=instagram_autoDM_collection&c=138598695:instagram_autoDM_collection:11062196",
+    images: [
+      "https://images.meesho.com/images/products/1090235139/r2zlr.jpg?width=1024",
+      "https://images.meesho.com/images/products/1090235139/spbyl.jpg?width=1024",
+      "https://images.meesho.com/images/products/1090235139/ncs3q.jpg?width=1024",
+      "https://images.meesho.com/images/products/1090235139/hxu6u.jpg?width=1024",
+    ],
+    description:
+      "A warm brown fleece sweatshirt with a half-zip front, high collar and cuffed long sleeves. Soft, breathable fleece in a solid finish with a relaxed regular fit - an easy layer for winter, college, travel and casual outings. Available in sizes S, L and XL.",
+    highlights: [
+      "Soft fleece with a clean solid brown finish",
+      "Half-zip front and high collar with cuffed sleeves",
+      "Relaxed regular fit for everyday layering",
+      "Sizes S, L and XL (bust 36-45 in, length 27-30 in)",
+      "4 stars from 69 Meesho ratings",
+    ],
+    stylingNote:
+      "Layer over a tee with straight-leg jeans and sneakers for a relaxed weekend look, or pair with joggers for travel.",
+  },
 ];
 
 /* -------------------------------------------------------------------------- */

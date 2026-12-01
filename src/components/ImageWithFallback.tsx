@@ -387,6 +387,14 @@ const LOCAL_MIRROR_MAP: Record<string, string> = {
     "/products/top-041/product-41-3.jpg",
   "https://images.meesho.com/images/products/1054194589/jpqu8.jpg?width=1024":
     "/products/top-041/product-41-4.jpg",
+  "https://images.meesho.com/images/products/1090235139/r2zlr.jpg?width=1024":
+    "/products/top-042/product-42-main.jpg",
+  "https://images.meesho.com/images/products/1090235139/spbyl.jpg?width=1024":
+    "/products/top-042/product-42-2.jpg",
+  "https://images.meesho.com/images/products/1090235139/ncs3q.jpg?width=1024":
+    "/products/top-042/product-42-3.jpg",
+  "https://images.meesho.com/images/products/1090235139/hxu6u.jpg?width=1024":
+    "/products/top-042/product-42-4.jpg",
 };
 
 /** Prefer the locally hosted, web-sized copy; fall back to the Meesho CDN. */
